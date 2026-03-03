@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EuropiTravJ - Tu Viaje por Europa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Europi<span>TravJ</span></a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#experiencias">Experiencias</a></li>
+                <li><a href="#itinerario">Itinerario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Menú">&#9776;</button>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Descubre Europa</h1>
+            <p>Un viaje inolvidable por las ciudades más hermosas del continente</p>
+            <a href="#destinos" class="btn-primary">Explorar Destinos</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>&#8595;</span>
+        </div>
+    </header>
+
+    <section id="destinos" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Destinos Principales</h2>
+            <p class="section-subtitle">Cada ciudad tiene su propia magia esperando ser descubierta</p>
+            <div class="destinations-grid">
+                <div class="destination-card" data-city="paris">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80')">
+                        <div class="card-badge">Francia</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>París</h3>
+                        <p>La ciudad del amor y la luz. Desde la Torre Eiffel hasta los cafés de Montmartre, París enamora a cada paso.</p>
+                        <div class="card-details">
+                            <span class="detail"><strong>3</strong> días</span>
+                            <span class="detail"><strong>12</strong> lugares</span>
+                            <span class="detail-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-city="roma">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=80')">
+                        <div class="card-badge">Italia</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Roma</h3>
+                        <p>La Ciudad Eterna donde cada calle es un museo al aire libre. El Coliseo, el Vaticano y la pasta más deliciosa.</p>
+                        <div class="card-details">
+                            <span class="detail"><strong>4</strong> días</span>
+                            <span class="detail"><strong>15</strong> lugares</span>
+                            <span class="detail-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-city="barcelona">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1583422409516-2895a77efded?w=600&q=80')">
+                        <div class="card-badge">España</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Barcelona</h3>
+                        <p>Arte, playa y gastronomía. La obra de Gaudí cobra vida en cada rincón de esta vibrante ciudad mediterránea.</p>
+                        <div class="card-details">
+                            <span class="detail"><strong>3</strong> días</span>
+                            <span class="detail"><strong>10</strong> lugares</span>
+                            <span class="detail-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-city="amsterdam">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=600&q=80')">
+                        <div class="card-badge">Países Bajos</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Ámsterdam</h3>
+                        <p>Canales pintorescos, museos de clase mundial y una cultura vibrante. Una joya del norte de Europa.</p>
+                        <div class="card-details">
+                            <span class="detail"><strong>2</strong> días</span>
+                            <span class="detail"><strong>8</strong> lugares</span>
+                            <span class="detail-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-city="praga">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=600&q=80')">
+                        <div class="card-badge">República Checa</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Praga</h3>
+                        <p>La ciudad de las cien torres. Un cuento de hadas gótico con puentes medievales y cerveza artesanal.</p>
+                        <div class="card-details">
+                            <span class="detail"><strong>2</strong> días</span>
+                            <span class="detail"><strong>9</strong> lugares</span>
+                            <span class="detail-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-city="santorini">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=600&q=80')">
+                        <div class="card-badge">Grecia</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Santorini</h3>
+                        <p>Atardeceres legendarios, casas blancas con cúpulas azules y el mar Egeo como telón de fondo perfecto.</p>
+                        <div class="card-details">
+                            <span class="detail"><strong>3</strong> días</span>
+                            <span class="detail"><strong>7</strong> lugares</span>
+                            <span class="detail-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencias" class="experiences">
+        <div class="container">
+            <h2 class="section-title">Experiencias Únicas</h2>
+            <p class="section-subtitle">Momentos que se quedan grabados para siempre</p>
+            <div class="experiences-grid">
+                <div class="experience-item">
+                    <div class="experience-icon">&#127860;</div>
+                    <h3>Gastronomía</h3>
+                    <p>Desde croissants en París hasta pasta en Roma. Cada destino es una aventura culinaria.</p>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-icon">&#127963;</div>
+                    <h3>Arquitectura</h3>
+                    <p>Catedrales góticas, palacios renacentistas y obras maestras modernas de Gaudí.</p>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-icon">&#127912;</div>
+                    <h3>Arte y Cultura</h3>
+                    <p>El Louvre, los Museos Vaticanos, el Rijksmuseum. Europa es el hogar del arte mundial.</p>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-icon">&#127749;</div>
+                    <h3>Paisajes</h3>
+                    <p>Desde los Alpes suizos hasta las playas griegas, paisajes que quitan el aliento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-banner">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="6">0</span>
+                    <span class="stat-label">Ciudades</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="17">0</span>
+                    <span class="stat-label">Días de Viaje</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="61">0</span>
+                    <span class="stat-label">Lugares por Visitar</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Países</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="itinerario" class="itinerary">
+        <div class="container">
+            <h2 class="section-title">Itinerario del Viaje</h2>
+            <p class="section-subtitle">Nuestra ruta por Europa paso a paso</p>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h3>París, Francia</h3>
+                        <span class="timeline-date">Días 1-3</span>
+                        <p>Llegada a París. Torre Eiffel, Museo del Louvre, paseo por los Campos Elíseos, Montmartre y crucero por el Sena.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h3>Ámsterdam, Países Bajos</h3>
+                        <span class="timeline-date">Días 4-5</span>
+                        <p>Tren a Ámsterdam. Recorrido en bicicleta por los canales, Museo Van Gogh, Casa de Ana Frank y barrio Jordaan.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h3>Praga, República Checa</h3>
+                        <span class="timeline-date">Días 6-7</span>
+                        <p>Vuelo a Praga. Puente de Carlos, Castillo de Praga, Plaza de la Ciudad Vieja y cervecerías tradicionales.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <h3>Roma, Italia</h3>
+                        <span class="timeline-date">Días 8-11</span>
+                        <p>Vuelo a Roma. Coliseo, Foro Romano, Vaticano, Fontana di Trevi, Panteón y Trastevere.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">5</div>
+                    <div class="timeline-content">
+                        <h3>Barcelona, España</h3>
+                        <span class="timeline-date">Días 12-14</span>
+                        <p>Vuelo a Barcelona. Sagrada Familia, Park Güell, Las Ramblas, Barrio Gótico y playa de la Barceloneta.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">6</div>
+                    <div class="timeline-content">
+                        <h3>Santorini, Grecia</h3>
+                        <span class="timeline-date">Días 15-17</span>
+                        <p>Vuelo a Santorini. Oia al atardecer, playas volcánicas, cata de vinos y despedida frente al mar Egeo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galería de Inspiración</h2>
+            <p class="section-subtitle">Imágenes que despiertan las ganas de viajar</p>
+            <div class="gallery-grid">
+                <div class="gallery-item large" style="background-image: url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800&q=80')">
+                    <div class="gallery-overlay"><span>París de noche</span></div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=600&q=80')">
+                    <div class="gallery-overlay"><span>Venecia</span></div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=600&q=80')">
+                    <div class="gallery-overlay"><span>Alpes Suizos</span></div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80')">
+                    <div class="gallery-overlay"><span>Santorini</span></div>
+                </div>
+                <div class="gallery-item large" style="background-image: url('https://images.unsplash.com/photo-1529260830199-42c24126f198?w=800&q=80')">
+                    <div class="gallery-overlay"><span>Praga al amanecer</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Planifica tu Viaje</h2>
+            <p class="section-subtitle">¿Listo para tu aventura europea? Contáctanos</p>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="destino">Destino favorito</label>
+                    <select id="destino" name="destino">
+                        <option value="">Selecciona un destino</option>
+                        <option value="paris">París</option>
+                        <option value="roma">Roma</option>
+                        <option value="barcelona">Barcelona</option>
+                        <option value="amsterdam">Ámsterdam</option>
+                        <option value="praga">Praga</option>
+                        <option value="santorini">Santorini</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu viaje soñado..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Enviar Consulta</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Europi<span>TravJ</span></h3>
+                    <p>Haciendo realidad tu sueño europeo</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#experiencias">Experiencias</a></li>
+                        <li><a href="#itinerario">Itinerario</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram">&#128247;</a>
+                        <a href="#" aria-label="Twitter">&#128038;</a>
+                        <a href="#" aria-label="Facebook">&#127760;</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EuropiTravJ. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
